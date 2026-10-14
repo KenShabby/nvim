@@ -4,9 +4,6 @@ vim.g.maplocalleader = ' '
 
 vim.g.have_nerd_font = true
 
--- See `:help vim.o`
---  For more options, you can see `:help option-list`
-
 -- Make line numbers default
 vim.o.relativenumber = true
 vim.o.number = true
@@ -58,11 +55,10 @@ vim.opt.shiftwidth = 4
 vim.o.inccommand = 'split'
 
 -- Minimal number of screen lines to keep above and below the cursor.
-vim.o.scrolloff = 10
+vim.o.scrolloff = 5
 
 -- if performing an operation that would fail due to unsaved changes in the buffer (like `:q`),
 -- instead raise a dialog asking if you wish to save the current file(s)
--- See `:help 'confirm'`
 vim.o.confirm = true
 
 -- [[ Basic Keymaps ]]
